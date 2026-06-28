@@ -1,0 +1,1 @@
+this project is designed to monitor driver distraction using real-time analysus of attention pstterns.It alerts the driver by monitoring him by given features.there are more than a couple of features to alert the driver.Thi project is an prtotyoe of how it works,using ai tool it can be enhanced even more
